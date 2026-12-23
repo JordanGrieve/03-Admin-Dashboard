@@ -1,7 +1,9 @@
 # Admin Dashboard
 
 The front end of an online shop's admin dashboard: sales, products, users and orders, shown
-as animated charts and searchable tables. A practice project for charts and layout in React.
+as animated charts and searchable tables. I built it by following a tutorial, based on
+[burakorkmez/react-admin-dashboard](https://github.com/burakorkmez/react-admin-dashboard), to
+practise charts and layout in React.
 
 **Live:** <https://03-admin-dashboard.vercel.app>
 
