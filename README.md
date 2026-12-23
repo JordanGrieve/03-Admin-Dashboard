@@ -1,12 +1,32 @@
-# React + Vite
+# Admin Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The front end of an online shop's admin dashboard: sales, products, users and orders, shown
+as animated charts and searchable tables. A practice project for charts and layout in React.
 
-Currently, two official plugins are available:
+**Live:** <https://03-admin-dashboard.vercel.app>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![The Overview page: four summary cards, a sales line chart and a pie chart of product categories, with a sidebar of seven pages](docs/images/overview.jpg)
 
-## Expanding the ESLint configuration
+All the data is made up and written into the components. There's no backend, so nothing you
+change is saved.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## What's in it
+
+Seven pages: Overview, Products, Users, Sales, Orders, Analytics and Settings. The product
+table filters as you type, by name or category.
+
+## Tech stack
+
+- React 19 and React Router 7, built with Vite
+- Recharts for the charts
+- Framer Motion for the animation
+- Tailwind CSS 3
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the address Vite prints, usually http://localhost:5173.
